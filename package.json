@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-clashofclans",
   "version": "0.1.0",
-  "description": "An n8n node to interact with Clash of Clans API",
+  "description": "An n8n community node to interact with Clash of Clans API",
   "license": "MIT",
   "homepage": "https://github.com/supr1yo/n8n-nodes-clashofclans",
   "keywords": ["n8n-community-node-package"],
